@@ -3,12 +3,6 @@ Google helps you to find Vulnerable Websites that Indexed in Google Search Resul
 
 ****
 
-In this articles I made you can read all about Google Dorks:
-- https://hackingpassion.com/dorks-eye-google-hacking-dork-scraping-and-searching-script/
-- https://hackingpassion.com/google-dorks-an-easy-way-of-hacking/
-
-****
-
 ![Screenshot](banner_dork1.png)
 
 ****
@@ -17,8 +11,8 @@ In this articles I made you can read all about Google Dorks:
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/BullsEye0/google_dork_list.git
-cd google_dork_list
+git clone https://github.com/Martinz328/google-dork-list.git
+cd google-dork-list
 ```
 
 2. **View the dork list:**
@@ -41,48 +35,7 @@ cat google_dork_list.txt
 # Contact with the coder
 Social Networks - Connect
 
-* Website [HackingPassion.com](https://hackingpassion.com)
+* Website [Martins](https://martins28.vercel.app)
 
-* [Facebook Personal](https://www.facebook.com/profile.php?id=100069546190609)
+* [linkedin](https://www.linkedin.com/in/martins-ngalame-b7b930340)
 
-* [linkedin](https://www.linkedin.com/in/jolandadekoff/)
-
-* [Youtube](https://www.youtube.com/@HackingPassion)
-
-* [Facebook Page](https://www.facebook.com/ethical.hack.group)
-
-* [Facebook Group](https://www.facebook.com/groups/ethical.hack.group/)
-
-
-***
-
-## 💻 Support this project
-
-If you find this resource useful, consider supporting my work:  
-[❤️ Sponsor BullsEye](https://github.com/sponsors/BullsEye0)
-
-Get the full hands-on course:  
-**[Ethical Hacking Complete Course – Zero to Expert](https://www.udemy.com/course/ethical-hacking-complete-course-zero-to-expert/?couponCode=AUGUST2026)**
-
-(supports me directly as your instructor!)
-
-Professional penetration testing. Zero to Expert.  
-✅ Kali Linux + Parrot OS  
-✅ Real-world hacking scenarios  
-✅ All major tools & techniques  
-✅ Beginner-friendly  
-
-HACKING IS NOT A HOBBY, BUT A WAY OF LIFE 🎯
-
-***
-
-## Donate
-
-I have developed google_dork_list because I am passionate about this. 
-Donations are one of the many ways to support what I do.
-
-[Donate](https://hackingpassion.com/donate/)
-
-BAT: Use [Brave](https://brave.com/bul891) and donate on any of my web pages/profiles
-
-[![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=R96YN2PUS8V8W)

@@ -1,23 +1,12 @@
-# Google Dork List
 
-▄▀  ████▄ ████▄   ▄▀  █     ▄███▄       ██▄   ████▄ █▄▄▄▄ █  █▀  ▄▄▄▄▄
-     ▄▀    █   █ █   █ ▄▀    █     █▀   ▀      █  █  █   █ █  ▄▀ █▄█   █     ▀▄
-     █ ▀▄  █   █ █   █ █ ▀▄  █     ██▄▄        █   █ █   █ █▀▀▌  █▀▄ ▄  ▀▀▀▀▄
-     █   █ ▀████ ▀████ █   █ ███▄  █▄   ▄▀     █  █  ▀████ █  █  █  █ ▀▄▄▄▄▀
-      ███               ███      ▀ ▀███▀       ███▀          █     █
-                                                            ▀     ▀
 
-**Author:** Jolanda de Koff  
-**GitHub:** [BullsEye0](https://github.com/BullsEye0)  
-**Website:** [HackingPassion.com](https://hackingpassion.com)  
+**Author:** Martinz 
+**GitHub:** [Martinz328](https://github.com/Martinz328)  
+**Website:** [Martinz](https://martins28.vercel.app/contact)  
 
-💡 **Want to master Google Dorking?**  
-Get the full hands-on course: [Ethical Hacking Complete Course – Zero to Expert](https://www.udemy.com/course/ethical-hacking-complete-course-zero-to-expert/?couponCode=JANUARY26)
-
----
+--
 
 A collection of 13.750+ Google Dorks.  
-Hi there, Shall we play a game..? 😃
 
 0admin/
 0manager/
